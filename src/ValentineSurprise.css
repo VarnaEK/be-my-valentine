@@ -1,0 +1,55 @@
+.container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: cursive;
+}
+
+h1 {
+  color: #b30059;
+  font-size: 2.5rem;
+}
+
+.buttons {
+  position: relative;
+  margin-top: 40px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  padding: 16px 36px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.yes {
+  background: #ff4d88;
+  color: white;
+  margin-right: 20px;
+  transition: transform 0.3s ease;
+}
+
+.yes:hover {
+  transform: scale(1.1);
+}
+
+.no {
+  background: white;
+  color: #ff4d88;
+  position: absolute;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); /* SMOOTH */
+}
+
+.success {
+  font-size: 3rem;
+   color: #ba134b;
+}
